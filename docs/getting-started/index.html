@@ -1,0 +1,12 @@
+<p>Your site is live. This page covers what's already set up and where to go from here.</p>
+<h2>What create-carapace built</h2>
+<p>Two GitHub repos: an app repo (the site's code) and a content repo (this one). A GitHub App with write access to the content repo only — never the app repo. Cloudflare Pages, plus four Workers: a preview server, a scheduler, an image uploader, and a remote MCP server.</p>
+<h2>Editing content</h2>
+<p>Content is edited through MCP tools, not an admin panel. Connect this site's MCP server to Claude (or any MCP client), and an author — human or AI agent — can create, edit, and publish posts and docs directly. Every edit is a real commit to this repo.</p>
+<blockquote class="callout-info">See the <a href="/docs/reference/tools/">MCP Tool Reference</a> for every available tool and its parameters.</blockquote>
+<h2>Publishing</h2>
+<p>Edits land on a draft branch first. Publishing merges that branch and triggers a rebuild — there's no separate "deploy" step to remember.</p>
+<h2>Customizing the site</h2>
+<p>Colors, fonts, and content width are tokens, editable through MCP the same way content is — see the <a href="/docs/reference/style-guide/">Style Guide Reference</a>. Anything deeper (templates, layout) lives in the app repo as plain TypeScript/CSS, overridable per-file without forking Carapace itself.</p>
+<h2>Configuration</h2>
+<p>Every environment variable this site reads, and its default, is listed in the <a href="/docs/reference/config/">Configuration Reference</a>.</p>

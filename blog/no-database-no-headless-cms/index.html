@@ -1,0 +1,12 @@
+<p>Ask most CMS vendors what happens if their service goes down, and the honest answer is: your content stops loading. Carapace can't have that problem, because there's no service to go down.</p>
+<h2>Content as files, not rows</h2>
+<p>A Carapace post is an HTML file sitting next to a small JSON sidecar of metadata — title, date, tags, draft status. That's the entire schema. There's no database migration to run when you add a field, because "adding a field" just means writing a new key.</p>
+<pre><code class="language-json">{
+  "title": "No Database, No Headless CMS",
+  "date": "2026-07-13",
+  "tags": ["cms", "architecture", "git"]
+}</code></pre>
+<h2>Drafts are branches</h2>
+<p>A draft post is a branch that hasn't merged to <code>main</code> yet. Reviewing a post before it ships looks exactly like reviewing a pull request, because it is one.</p>
+<blockquote class="callout-info">Publishing is a merge. Unpublishing is a revert. Your entire editorial history is <code>git log</code>.</blockquote>
+<p>No export tool required to leave, either — the content was always just files.</p>
